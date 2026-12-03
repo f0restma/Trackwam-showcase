@@ -1,0 +1,16 @@
+TrackWAM public showcase
+
+This repository contains documentation and demonstration media only.
+Implementation source and its Git history are maintained separately.
+
+MiniCPM-Robot / MiniCPM-RobotTrack
+Copyright 2026 The OpenBMB Team. All rights reserved.
+https://github.com/OpenBMB/MiniCPM-Robot
+
+ReferTrack QA / target-selection protocol and TI/TVI/TVBI adaptation
+Copyright 2026 ReferTrack authors. Licensed under Apache-2.0.
+https://github.com/MedlarTea/referTrack
+Reference revision: 80f8529e182c6a5cb6984d8a6b7d3e8cb1f3a588.
+
+Original copyright and attribution are retained. Third-party scene, humanoid
+and model assets retain their own terms; no datasets or weights are included.
